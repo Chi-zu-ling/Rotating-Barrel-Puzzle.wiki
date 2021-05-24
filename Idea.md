@@ -7,9 +7,9 @@ In short, the game creates a Barrel. made up of cylinders. Each cylinder bearing
 The Goal of the player is to connect the front with the barrel with the end of the barrel with the right color by rotating each Cylinder so that one ongoing colored line lines up.
 
 As for the moment, there is no Concrete, final goal or currency/ points the player can earn, so it is just a short simple game to play when bored.
-.
-.
-.
+=
+=
+=
 1.2 Inspiration
 
 Most of the inspiration behind the game come from other puzzle games i
