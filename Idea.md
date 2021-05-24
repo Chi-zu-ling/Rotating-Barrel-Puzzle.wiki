@@ -1,5 +1,6 @@
 
 1.1The basic 
+
 premise behind the game is: “an ongoing puzzle”.
 In short, the game creates a Barrel. made up of cylinders. Each cylinder bearing marks on the left and right side, these marks, when bearing the same color as each other, and in range,  are connected via lines.
 
@@ -8,7 +9,8 @@ The Goal of the player is to connect the front with the barrel with the end of t
 As for the moment, there is no Concrete, final goal or currency/ points the player can earn, so it is just a short simple game to play when bored.
 
 1.2 Inspiration
-	Most of the inspiration behind the game come from other puzzle games i
+
+Most of the inspiration behind the game come from other puzzle games i
 (the developer) have played so far, mainly Lyne, as it also has a somewhat ongoing puzzle mode ( that being ‘Dailies’ which generates two random sets of 25 puzzles each).
 
 Also does Lyne work by having a start and end Squares which must be connected via lines to other, same colored squares, (or multi tiles). 
